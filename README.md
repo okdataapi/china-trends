@@ -40,7 +40,7 @@ curl "https://api.okdata.online/v1/weibo/trends/list" \
 { "code": "ok", "data": { "items": [ { "rank": 1, "name": "…", "heat": 1151333, "url": "https://s.weibo.com/…" } ] } }
 ```
 
-A new key comes with $0.10 of credit: [okdata.online/signup](https://okdata.online/signup/?src=gh-china-trends). The okdata MCP server (`https://api.okdata.online/mcp`) gives Claude, Cursor and other agents the same boards.
+A new key comes with $0.20 of credit: [okdata.online/signup](https://okdata.online/signup/?src=gh-china-trends). The okdata MCP server (`https://api.okdata.online/mcp`) gives Claude, Cursor and other agents the same boards.
 
 ## 中文
 
